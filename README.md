@@ -1,0 +1,2 @@
+# ethnographic-film-editing-minutes
+民族志纪录片剪辑会议蒙太奇纪要全栈系统——前端同步粗剪时间线与田野笔记，后端处理导演与人类学家讨论，pyannote区分剪辑师与学者，Whisper转写影像伦理与叙事结构讨论，OpenAI形成剪辑决定清单与字幕说明摘要
